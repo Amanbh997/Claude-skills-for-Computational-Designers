@@ -278,77 +278,77 @@ START: What is the primary design challenge?
 |   +-- Are the variables well-defined and bounded?
 |       +-- YES --> PARAMETRIC DESIGN
 |       |   Tools: Grasshopper, Dynamo
-|       |   Skills: parametric-modeling, surface-rationalization
+|       |   Skills: parametric-modeling, facade-computation
 |       |
 |       +-- NO --> GENERATIVE DESIGN
 |           Tools: Grasshopper + Galapagos/Octopus, Dynamo + Refinery
-|           Skills: generative-design, optimization-solvers
+|           Skills: generative-design, optimization-methods
 |
 +-- [B] "I need to generate designs from rules or procedures"
 |   |
 |   +-- Are rules geometric (shapes, patterns)?
 |   |   +-- YES --> ALGORITHMIC DESIGN (Shape Grammars, L-Systems)
 |   |   |   Tools: Grasshopper, Python scripting, Processing
-|   |   |   Skills: algorithmic-patterns, form-generation
+|   |   |   Skills: algorithmic-patterns, computational-geometry
 |   |   |
 |   |   +-- NO (rules are spatial/programmatic) --> ALGORITHMIC DESIGN (Space Planning)
 |   |       Tools: Grasshopper, custom Python, Dynamo
-|   |       Skills: space-planning, graph-based-layout
+|   |       Skills: design-automation, data-driven-design
 |   |
 +-- [C] "I need to optimize for measurable performance"
 |   |
 |   +-- Which performance domain?
 |       +-- Structural --> PERFORMANCE-DRIVEN (Structural)
 |       |   Tools: Karamba3D, Kangaroo, Millipede
-|       |   Skills: structural-optimization, form-finding
+|       |   Skills: structural-computation, optimization-methods
 |       |
 |       +-- Environmental (energy, daylight, wind) --> PERFORMANCE-DRIVEN (Environmental)
 |       |   Tools: Ladybug/Honeybee, ClimateStudio, Butterfly/Eddy3D
-|       |   Skills: environmental-analysis, climate-responsive-design
+|       |   Skills: environmental-simulation, facade-computation
 |       |
 |       +-- Multi-objective --> GENERATIVE + PERFORMANCE-DRIVEN
 |           Tools: Octopus, Opossum, Colibri + simulation tools
-|           Skills: multi-objective-optimization, design-space-exploration
+|           Skills: optimization-methods, generative-design
 |
 +-- [D] "I need to incorporate real-world data into design"
 |   |
 |   +-- What kind of data?
 |       +-- GIS/Geospatial --> DATA-DRIVEN (GIS)
 |       |   Tools: Elk, Heron, QGIS, ArcGIS
-|       |   Skills: site-analysis, urban-data
+|       |   Skills: data-driven-design, interoperability
 |       |
 |       +-- Sensor/IoT --> DATA-DRIVEN (Real-time)
 |       |   Tools: Firefly, custom APIs, Speckle
-|       |   Skills: responsive-systems, digital-twin
+|       |   Skills: data-driven-design, design-automation
 |       |
 |       +-- Demographic/Programmatic --> DATA-DRIVEN (Programming)
 |           Tools: Excel/CSV + Grasshopper, Python + Pandas
-|           Skills: program-analysis, data-visualization
+|           Skills: data-driven-design, scripting-reference
 |
 +-- [E] "I need to prepare design for manufacturing"
 |   |
 |   +-- What fabrication method?
 |       +-- CNC (subtractive) --> FABRICATION
 |       |   Tools: RhinoCAM, Grasshopper toolpath plugins
-|       |   Skills: cnc-fabrication, nesting-optimization
+|       |   Skills: digital-fabrication, design-automation
 |       |
 |       +-- 3D Printing (additive) --> FABRICATION
 |       |   Tools: Silkworm, custom G-code, slicer integration
-|       |   Skills: additive-manufacturing, toolpath-generation
+|       |   Skills: digital-fabrication, scripting-reference
 |       |
 |       +-- Robotic --> FABRICATION (Robotic)
 |       |   Tools: HAL Robotics, KUKA|prc, Robots
-|       |   Skills: robotic-fabrication, toolpath-planning
+|       |   Skills: digital-fabrication, design-automation
 |       |
 |       +-- Formwork/Mold --> FABRICATION
 |           Tools: Grasshopper + Unrolling, nesting plugins
-|           Skills: formwork-design, surface-development
+|           Skills: facade-computation, digital-fabrication
 |
 +-- [F] "I need to exchange data between platforms"
     |
     +-- INTEROPERABILITY
         Tools: Speckle, Rhino.Inside, BHoM, IfcOpenShell
-        Skills: bim-interop, data-exchange
+        Skills: interoperability, bim-scripting
 ```
 
 ---
@@ -465,21 +465,21 @@ This section routes to the appropriate specialized skill based on the user's com
 |--------------------------|-------------------|-------------|
 | Parametric modeling, Grasshopper definition, sliders, parameters | `parametric-modeling` | Core parametric modeling workflows and best practices |
 | Generative design, evolutionary optimization, multi-objective | `generative-design` | Generative and evolutionary design strategies |
-| Form-finding, minimal surfaces, hanging chain, Kangaroo | `form-finding` | Physics-based form-finding and dynamic relaxation |
+| Form-finding, minimal surfaces, hanging chain, Kangaroo | `structural-computation` | Physics-based form-finding and dynamic relaxation |
 | Structural analysis, FEA, Karamba, load paths | `structural-computation` | Computational structural analysis and optimization |
 | Environmental analysis, energy, daylight, Ladybug, Honeybee | `environmental-simulation` | Environmental performance simulation workflows |
-| Facade, panelization, rationalization, cladding | `surface-rationalization` | Surface panelization and fabrication rationalization |
+| Facade, panelization, rationalization, cladding | `facade-computation` | Surface panelization and fabrication rationalization |
 | Robotic fabrication, CNC, 3D printing, toolpath | `digital-fabrication` | Digital fabrication and robotic manufacturing |
 | Data exchange, IFC, Speckle, Rhino.Inside, BIM | `interoperability` | Cross-platform data exchange and BIM integration |
-| Urban analysis, GIS, site data, morphology | `urban-computation` | Urban-scale computational analysis and generation |
-| Python scripting, C#, code, algorithm | `scripting-for-designers` | Programming and scripting for computational designers |
-| Machine learning, neural network, classification, prediction | `ml-for-design` | Machine learning applications in AEC design |
-| Data visualization, dashboard, mapping | `data-visualization` | Design data visualization and communication |
-| Topology optimization, material distribution | `topology-optimization` | Topology optimization methods and workflows |
-| Mesh, subdivision, remeshing, geometry processing | `geometry-processing` | Computational geometry and mesh processing |
+| Urban analysis, GIS, site data, morphology | `data-driven-design` | Urban-scale computational analysis and generation |
+| Python scripting, C#, code, algorithm | `scripting-reference` | Programming and scripting for computational designers |
+| Machine learning, neural network, classification, prediction | `ml-for-aec` | Machine learning applications in AEC design |
+| Data visualization, dashboard, mapping | `data-driven-design` | Design data visualization and communication |
+| Topology optimization, material distribution | `optimization-methods` | Topology optimization methods and workflows |
+| Mesh, subdivision, remeshing, geometry processing | `mesh-processing` | Computational geometry and mesh processing |
 | Pattern, tessellation, tiling, ornament | `algorithmic-patterns` | Algorithmic pattern generation and tessellation |
-| Responsive, adaptive, kinetic, smart materials | `responsive-systems` | Responsive and adaptive building systems |
-| Workflow, pipeline, automation, batch processing | `workflow-automation` | Computational design workflow automation |
+| Responsive, adaptive, kinetic, smart materials | `facade-computation` | Responsive and adaptive building systems |
+| Workflow, pipeline, automation, batch processing | `design-automation` | Computational design workflow automation |
 
 ### Routing Logic
 
@@ -504,6 +504,7 @@ The following reference files provide deeper knowledge for each foundational top
 | `references/tools-ecosystem.md` | Complete tool descriptions, capabilities, licensing, workflows, integration points, community resources, plugin ecosystems | 400+ |
 | `references/core-concepts.md` | Data structures, mathematical foundations, coordinate systems, tolerance, computational complexity, recursion/iteration patterns | 350+ |
 | `references/learning-pathways.md` | Beginner-to-expert learning roadmaps by tool, by domain; key books, courses, conferences, communities, portfolio guidance | 300+ |
+| `references/workflow-resource-pack.md` | Workflow defaults, project intake checklist, prompting framework, and output standards for your custom practice | 50+ |
 
 ### How to Use References
 

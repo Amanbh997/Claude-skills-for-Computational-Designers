@@ -47,6 +47,56 @@ Once installed, just ask Claude anything about computational design, parametric 
 
 ---
 
+## Baseline First, Then Tune
+
+This repository now supports a baseline-first rollout model:
+
+1. Start with upstream behavior unchanged.
+2. Run the benchmark prompt suite in `BENCHMARK_PROMPTS.md`.
+3. Record findings in `BASELINE_TEST_REPORT.md`.
+4. Apply customization on `custom-workflow-layer`.
+5. Re-run the same benchmark set and compare results.
+
+This keeps quality measurable while you expand and tune skills over time.
+
+## Custom Layer Workflow
+
+- Baseline branch: `main`
+- Initial baseline tag: `baseline-upstream-main`
+- Custom branch: `custom-workflow-layer`
+- Process guide: `CUSTOM_LAYER_WORKFLOW.md`
+
+Keep most heavy customization in `references/` files, and keep `SKILL.md` files focused on routing and execution guidance.
+
+## Ongoing Tune-and-Validate Rhythm
+
+Use this recurring cycle:
+
+### Every tuning pass
+
+- Update or add workflow resources in relevant `references/` files.
+- Keep routing in `skills/cd-foundations/SKILL.md` aligned to real skill slugs.
+- Run benchmark prompts and capture delta vs. prior run.
+- Log changes and outcomes in `CHANGELOG.md`.
+
+### Monthly
+
+- Pull upstream updates into `main`.
+- Merge/rebase into `custom-workflow-layer`.
+- Re-run benchmark suite and note regressions.
+- Prune stale references and duplicate guidance.
+
+### Windows runtime prerequisites
+
+To run plugin and calculator scripts locally from terminal:
+
+- Claude Code CLI available as `claude` on `PATH`.
+- Python available as `python` on `PATH`.
+
+Without both binaries, static review still works, but live runtime tests are blocked.
+
+---
+
 ## How It Works
 
 Computational Design Skills uses a **progressive disclosure architecture** to stay lean while encoding deep technical knowledge:
