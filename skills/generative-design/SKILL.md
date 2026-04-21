@@ -1,11 +1,17 @@
 ---
-title: Generative Design
-description: Evolutionary algorithms, multi-objective optimization, design space exploration, fitness function design, population-based methods, and generative workflows for AEC computational design
-version: 1.0.0
-tags: [generative, evolutionary, optimization, genetic-algorithm, NSGA-II, design-space, fitness]
-auto_activate: true
-user_invocable: true
-invocation: /generative-design
+name: generative-design
+description: "Apply evolutionary algorithms and multi-objective optimization for AEC design space exploration including genetic algorithms, NSGA-II, fitness function design, population-based methods, and generative workflows. Use when exploring large design spaces, balancing conflicting objectives like structure vs. daylight vs. cost, or setting up evolutionary solvers with Galapagos, Octopus, or Wallacei."
+user-invocable: true
+triggers:
+  - generative
+  - evolutionary
+  - optimization
+  - genetic algorithm
+  - NSGA-II
+  - fitness function
+  - design space
+  - Galapagos
+  - Wallacei
 ---
 
 # Generative Design for AEC Computational Design
