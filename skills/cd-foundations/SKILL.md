@@ -1,10 +1,15 @@
 ---
-title: Computational Design Foundations
-description: Auto-activating foundation layer providing computational design paradigms, key pioneers, tools landscape, core concepts, and skill routing for all AEC computational design tasks
-version: 1.0.0
-tags: [computational-design, parametric, generative, algorithmic, AEC, foundation]
-auto_activate: true
-user_invocable: false
+name: cd-foundations
+description: "Auto-activate foundational knowledge layer providing computational design paradigms, pioneer references, tool landscape mapping, core geometry concepts, and skill routing for all AEC computational design tasks. Use when any computational design context is detected — parametric modeling, generative algorithms, structural analysis, facade engineering, or digital fabrication workflows."
+user-invocable: false
+triggers:
+  - computational design
+  - AEC
+  - parametric
+  - generative
+  - algorithmic
+  - architecture
+  - engineering
 ---
 
 # Computational Design Foundations

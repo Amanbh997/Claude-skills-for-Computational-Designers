@@ -1,11 +1,17 @@
 ---
-title: Digital Fabrication
-description: CNC milling, robotic fabrication, additive manufacturing, laser cutting, timber joinery, formwork design, assembly sequencing, and file preparation for digitally-fabricated AEC components
-version: 1.0.0
-tags: [fabrication, CNC, robotic, 3D-printing, laser-cutting, timber, formwork, G-code, RAPID, toolpath]
-auto_activate: true
-user_invocable: true
-invocation: /digital-fabrication
+name: digital-fabrication
+description: "Plan and execute digital fabrication workflows for AEC including CNC milling, robotic fabrication, additive manufacturing, laser cutting, timber joinery, formwork design, assembly sequencing, and file-to-factory pipeline preparation. Use when preparing models for CNC cutting, 3D printing architectural components, programming robotic fabrication, or generating G-code and toolpaths."
+user-invocable: true
+triggers:
+  - fabrication
+  - CNC
+  - robotic
+  - 3D printing
+  - laser cutting
+  - timber joinery
+  - G-code
+  - toolpath
+  - additive manufacturing
 ---
 
 # Digital Fabrication in AEC

@@ -1,11 +1,18 @@
 ---
-title: Structural Computation
-description: Finite element analysis fundamentals, form-finding methods, shell and gridshell structures, topology optimization, structural optimization, material-aware computation, and computational structural tools for AEC
-version: 1.0.0
-tags: [structural, FEA, form-finding, topology-optimization, shell, gridshell, Karamba, Kangaroo, funicular]
-auto_activate: true
-user_invocable: true
-invocation: /structural-computation
+name: structural-computation
+description: "Perform structural analysis and form-finding for AEC projects including finite element analysis fundamentals, shell and gridshell structures, topology optimization, dynamic relaxation, and material-aware computation using Karamba3D and Kangaroo Physics. Use when designing load-bearing structures, running FEA, form-finding shells or cables, or optimizing structural topology."
+user-invocable: true
+triggers:
+  - structural
+  - FEA
+  - form-finding
+  - topology optimization
+  - shell structure
+  - gridshell
+  - Karamba
+  - Kangaroo
+  - load
+  - stress
 ---
 
 # Structural Computation

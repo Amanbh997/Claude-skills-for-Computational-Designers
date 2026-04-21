@@ -1,11 +1,16 @@
 ---
-title: Parametric Modeling
-description: Parametric design methodology, data structures, constraint systems, Grasshopper and Dynamo patterns, parameter space exploration, and associative geometry for AEC computational design
-version: 1.0.0
-tags: [parametric, grasshopper, dynamo, data-trees, constraints, associative-geometry]
-auto_activate: true
-user_invocable: true
-invocation: /parametric-modeling
+name: parametric-modeling
+description: "Guide parametric design methodology including data structures, constraint systems, Grasshopper and Dynamo patterns, parameter space exploration, and associative geometry for AEC computational design. Use when building parametric definitions, exploring design variants through slider-driven models, setting up data trees, or authoring constraint-based geometry in Grasshopper or Dynamo."
+user-invocable: true
+triggers:
+  - parametric
+  - grasshopper
+  - dynamo
+  - data tree
+  - slider
+  - parameter
+  - constraint
+  - associative geometry
 ---
 
 # Parametric Modeling for AEC Computational Design
